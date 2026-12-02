@@ -1,4 +1,4 @@
-# Real-Time Multi-Object Tracking using YOLOv8 + ByteTrack
+# Real-Time Multi-Object Tracking using YOLOv8 and ByteTrack
 
 A clean, modular Python implementation of **real-time multi-object detection and tracking** using **Ultralytics YOLOv8** and **ByteTrack** with OpenCV webcam capture.
 
